@@ -1,0 +1,2 @@
+import { ActivityTimeline, EmailDraftModal } from "@/components/crm";
+export default function Page(){return <div className="space-y-4"><h1 className="text-xl font-semibold">Ficha de contacto</h1><div className="flex gap-2"><button className="rounded bg-slate-900 text-white px-3 py-2">Añadir interacción</button><button className="rounded border px-3 py-2">Crear oportunidad</button><button className="rounded border px-3 py-2">Programar follow-up</button></div><EmailDraftModal/><ActivityTimeline items={["Llamada inicial","Email draft prepared"]}/></div>}
