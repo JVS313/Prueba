@@ -1,0 +1,15 @@
+export const ContactCard = ({title}:{title:string}) => <div className="rounded-xl border bg-white p-4">{title}</div>;
+export const CompanyCard = ContactCard;
+export const OpportunityCard = ContactCard;
+export const ActivityTimeline = ({items}:{items:string[]}) => <ul className="space-y-2">{items.map((i)=><li key={i} className="rounded border bg-white p-2">{i}</li>)}</ul>;
+export const FollowUpList = ActivityTimeline;
+export const PriorityBadge = ({value}:{value:string}) => <span className="rounded bg-slate-200 px-2 py-1 text-xs">{value}</span>;
+export const RelationshipLevelBadge = PriorityBadge;
+export const ServiceInterestTags = ({tags}:{tags:string[]}) => <div className="flex gap-2 flex-wrap">{tags.map((t)=><span key={t} className="text-xs rounded bg-blue-100 px-2 py-1">{t}</span>)}</div>;
+export const SalesforceNoteBox = ({text}:{text:string}) => <textarea defaultValue={text} className="w-full min-h-24 rounded border p-2" />;
+export const EmailDraftModal = () => <div className="rounded border p-4 bg-white">AI Follow-up Assistant (mock)</div>;
+export const EmailDraftEditor = SalesforceNoteBox;
+export const GlobalSearch = () => <input className="w-full rounded border p-2" placeholder="Buscar por contacto, empresa, oportunidad, notas..."/>;
+export const QuickFilters = () => <div className="flex flex-wrap gap-2">{["Contactos calientes","Sin follow-up","Propuestas enviadas"].map(f=><button key={f} className="rounded-full border px-3 py-1 text-xs">{f}</button>)}</div>;
+export const EmptyState = ({text}:{text:string}) => <div className="rounded-xl border-dashed border-2 p-6 text-slate-600">{text}</div>;
+export const ConfirmDeleteDialog = () => <div className="text-xs text-red-600">Confirmar eliminación</div>;
